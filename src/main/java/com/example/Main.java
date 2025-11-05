@@ -69,7 +69,7 @@ public class Main {
                     // invio a player "P"
                     // invio a opponent l'array con P alla fine
 
-                    else if {
+                    else if(vittoria(board) == false){
                         player_out.println("P");
                         opponent_out.println(board + "P");
                         break;
